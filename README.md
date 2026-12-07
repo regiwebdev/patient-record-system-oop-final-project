@@ -4,7 +4,7 @@ PROG211 Object-Oriented Programming 1, Group Project (Limkokwing University, Sie
 A Python OOP application with a PostgreSQL database and a PyQt6 interface for managing
 patients, doctors, appointments and medical records.
 
-**Group members:** [Reginald Obededom Alex Michael Johnson - 905006260], [Sidi Mohamed Saccoh - 905005747], [Emmanuel Meemore Jones - 905006350], [Alhaji Dauda Kamara - 905006362], [Nathaniel Ernest Awoonor Renner - 90500]
+**Group members:** [Reginald Obededom Alex Michael Johnson - 905006260], [Sidi Mohamed Saccoh - 905005747], [Emmanuel Meemore Jones - 905006350], [Alhaji Dauda Kamara - 905006362], [Nathaniel Ernest Awoonor Renner - 905005845]
 
 ## Features
 - Add, update, delete and search patients, doctors, appointments and medical records
